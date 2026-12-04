@@ -57,12 +57,14 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Reproductive Freedom for All](http://blogforchoice.com/)** | **[Spring 2027 Equity and Culture Intern](https://jobright.ai/jobs/info/6b1300e31d0a5ca530b3fa5b?utm_campaign=1056&utm_source=git)** | Washington, DC, United States | Hybrid | Dec 04 |
+| **[Clean Water Action](https://www.cleanwateraction.org)** | **[Environmental Organizer Full Time/Part Time/Internship](https://jobright.ai/jobs/info/6b12fc9b593d8542eff52f47?utm_campaign=1056&utm_source=git)** | Northampton, MA, United States | On Site | Dec 04 |
 | **[Land Trust Alliance](http://www.landtrustalliance.org)** | **[Government Relations Intern](https://jobright.ai/jobs/info/6b12ef197a4d7d5d6e91a9a9?utm_campaign=1056&utm_source=git)** | Washington, DC, United States | Hybrid | Dec 04 |
 | **[Bread for the World](https://www.bread.org/)** | **[International Policy Intern, Government Relations](https://jobright.ai/jobs/info/6b12ef1827e95e21ac715213?utm_campaign=1056&utm_source=git)** | Washington, DC, United States | Hybrid | Dec 04 |
 | **[EMCOR Group, Inc.](http://emcorgroup.com)** | **[Superintendent Intern](https://jobright.ai/jobs/info/6abd9371d9621c5b2838d186?utm_campaign=1056&utm_source=git)** | Des Moines, IA, United States | On Site | Dec 04 |
 | **[The Fowler Center](https://www.thefowlercenter.org)** | **[Community Engagement Intern Spring 2027](https://jobright.ai/jobs/info/6b12d41fb7f88d2004a8a40f?utm_campaign=1056&utm_source=git)** | Redford, MI, United States | On Site | Dec 04 |
 | **[United Nations Foundation](http://www.unfoundation.org)** | **[Intern, Policy, U.S. Climate Alliance](https://jobright.ai/jobs/info/6b12d1627a4d7d5d6e9192ea?utm_campaign=1056&utm_source=git)** | Washington, DC, United States | Remote | Dec 04 |
-| **[Economic Mobility Pathways - EMPath](https://www.empathways.org/)** | **[Advocacy Intern](https://jobright.ai/jobs/info/6b12623bcb4e76ecee63f5d6?utm_campaign=1056&utm_source=git)** | Boston, MA, United States | Hybrid | Dec 04 |
+| **[Economic Mobility Pathways - EMPath](https://www.empathways.org/)** | **[Advocacy Intern](https://jobright.ai/jobs/info/6b1273c5ceef8eadd2d74e0f?utm_campaign=1056&utm_source=git)** | Boston, MA, United States | Hybrid | Dec 04 |
 | **[Genmab](https://www.genmab.com)** | **[Evidence Generation Intern](https://jobright.ai/jobs/info/6aeb6b9482f0ac07744398d2?utm_campaign=1056&utm_source=git)** | Princeton, NJ, United States | Hybrid | Dec 04 |
 | **[Fellowship of Christian Athletes](http://www.fca.org)** | **[Intern](https://jobright.ai/jobs/info/6a6eb9dff5953013637f53cc?utm_campaign=1056&utm_source=git)** | Kansas City, MO, United States | On Site | Dec 04 |
 | **[North Carolina Department of Agriculture and Consumer Services](http://ncagr.gov)** | **[Community Development Intern](https://jobright.ai/jobs/info/6b12886a59467c9f3c09b9de?utm_campaign=1056&utm_source=git)** | Lake Forest, CA, United States | On Site | Dec 04 |
@@ -154,7 +156,5 @@ For a complete list, click the following sortable link below:
 | **[North Carolina Department of Agriculture and Consumer Services](http://ncagr.gov)** | **[Intern, Mayor's Office](https://jobright.ai/jobs/info/6af3713c10c7aed77861a820?utm_campaign=1056&utm_source=git)** | Richmond, VA, United States | On Site | Dec 02 |
 | **[Dewey Square Group](http://deweysquare.com)** | **[Latinovations/Public Affairs Intern](https://jobright.ai/jobs/info/6b103e7f9889c880105176fb?utm_campaign=1056&utm_source=git)** | Washington, DC, United States | Hybrid | Dec 02 |
 | **[Bowman Consulting](https://bowman.com)** | **[Right of Way Land Acquisition Intern - Summer 2027](https://jobright.ai/jobs/info/6ad5bf78950ef68d518308a6?utm_campaign=1056&utm_source=git)** | Ormond Beach, FL, United States | On Site | Dec 02 |
-| ↳ | **[Right of Way Land Acquisition Intern - Summer 2027](https://jobright.ai/jobs/info/6ad5c20154bbabbab06ef190?utm_campaign=1056&utm_source=git)** | Boynton Beach, FL, United States | On Site | Dec 02 |
-| **[Houston Endowment](https://www.houstonendowment.org/)** | **[Summer Intern](https://jobright.ai/jobs/info/6af3a212f6053e296fc7ee6d?utm_campaign=1056&utm_source=git)** | Houston, TX, United States | Hybrid | Dec 02 |
-| **[North Carolina Department of Agriculture and Consumer Services](http://ncagr.gov)** | **[Housing and Neighborhood Services Graduate Intern](https://jobright.ai/jobs/info/6b101dcd311724ec505f5f66?utm_campaign=1056&utm_source=git)** | Durham, North Carolina, United States | On Site | Dec 02 |
+| ↳ | **[Right of Way Land Acquisition Intern - Summer 2027](https://jobright.ai/jobs/info/6ad5bf74b0d1ea25e9f78de9?utm_campaign=1056&utm_source=git)** | Boynton Beach, FL, United States | On Site | Dec 02 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
