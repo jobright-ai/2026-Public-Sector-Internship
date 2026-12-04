@@ -57,6 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Economic Mobility Pathways - EMPath](https://www.empathways.org/)** | **[Advocacy Intern](https://jobright.ai/jobs/info/6b12455eceef8eadd2d73c23?utm_campaign=1056&utm_source=git)** | Boston, MA, United States | Hybrid | Dec 03 |
 | **[Palantir Technologies](http://www.palantir.com)** | **[Deployment Strategist, Internship - US Government](https://jobright.ai/jobs/info/6a5858200304e26a7e7e555f?utm_campaign=1056&utm_source=git)** | Honolulu, HI, United States | On Site | Dec 03 |
 | **[North Carolina Department of Agriculture and Consumer Services](http://ncagr.gov)** | **[Dept. of Public Social Services- Paid Internship](https://jobright.ai/jobs/info/6b12181116fb26a9adf2f68f?utm_campaign=1056&utm_source=git)** | Beaumont, CA, United States | On Site | Dec 03 |
 | **[Illinois Housing Development Authority](https://www.ihda.org/)** | **[Asset Management Intern](https://jobright.ai/jobs/info/6b11d08e59467c9f3c0967bf?utm_campaign=1056&utm_source=git)** | Chicago, IL, United States | Hybrid | Dec 03 |
@@ -136,7 +137,7 @@ For a complete list, click the following sortable link below:
 | **[North Carolina Department of Agriculture and Consumer Services](http://ncagr.gov)** | **[Intern, Mayor's Office](https://jobright.ai/jobs/info/6af3713c10c7aed77861a820?utm_campaign=1056&utm_source=git)** | Richmond, VA, United States | On Site | Dec 02 |
 | **[Dewey Square Group](http://deweysquare.com)** | **[Latinovations/Public Affairs Intern](https://jobright.ai/jobs/info/6b103e7f9889c880105176fb?utm_campaign=1056&utm_source=git)** | Washington, DC, United States | Hybrid | Dec 02 |
 | **[Bowman Consulting](https://bowman.com)** | **[Right of Way Land Acquisition Intern - Summer 2027](https://jobright.ai/jobs/info/6ad5bf78950ef68d518308a6?utm_campaign=1056&utm_source=git)** | Ormond Beach, FL, United States | On Site | Dec 02 |
-| ↳ | **[Right of Way Land Acquisition Intern - Summer 2027](https://jobright.ai/jobs/info/6ad5bf74b0d1ea25e9f78de9?utm_campaign=1056&utm_source=git)** | Boynton Beach, FL, United States | On Site | Dec 02 |
+| ↳ | **[Right of Way Land Acquisition Intern - Summer 2027](https://jobright.ai/jobs/info/6ad5c20154bbabbab06ef190?utm_campaign=1056&utm_source=git)** | Boynton Beach, FL, United States | On Site | Dec 02 |
 | **[Houston Endowment](https://www.houstonendowment.org/)** | **[Summer Intern](https://jobright.ai/jobs/info/6af3a212f6053e296fc7ee6d?utm_campaign=1056&utm_source=git)** | Houston, TX, United States | Hybrid | Dec 02 |
 | **[North Carolina Department of Agriculture and Consumer Services](http://ncagr.gov)** | **[Housing and Neighborhood Services Graduate Intern](https://jobright.ai/jobs/info/6b101dcd311724ec505f5f66?utm_campaign=1056&utm_source=git)** | Durham, North Carolina, United States | On Site | Dec 02 |
 | **[Quincy Institute](https://quincyinst.org/)** | **[Middle East Research Internship](https://jobright.ai/jobs/info/6b1016ea9889c8801051676c?utm_campaign=1056&utm_source=git)** | Washington, DC, United States | Remote | Dec 02 |
@@ -156,5 +157,4 @@ For a complete list, click the following sortable link below:
 | ↳ | **[Intern - Child Protection Services (Summer)](https://jobright.ai/jobs/info/6ac681b1064da25272e1ac27?utm_campaign=1056&utm_source=git)** | Aberdeen, South Dakota, United States | On Site | Dec 01 |
 | **[Malaria No More](http://malarianomore.org)** | **[Intern, Policy & Advocacy](https://jobright.ai/jobs/info/6b0f4d93e67c242f77940aba?utm_campaign=1056&utm_source=git)** | Washington, DC, United States | On Site | Dec 01 |
 | **[Americans for the Arts](http://www.americansforthearts.org/)** | **[2027 Research & Community Engagement Internship](https://jobright.ai/jobs/info/6b0f4d7d3537ca63765f6696?utm_campaign=1056&utm_source=git)** | United States | Remote | Dec 01 |
-| ↳ | **[2027 Arts Action Fund Internship](https://jobright.ai/jobs/info/6b0f4d36e67c242f77940a21?utm_campaign=1056&utm_source=git)** | Washington, DC, United States | Remote | Dec 01 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
