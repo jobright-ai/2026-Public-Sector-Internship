@@ -57,6 +57,8 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[North Carolina Department of Agriculture and Consumer Services](http://ncagr.gov)** | **[Community Development Intern](https://jobright.ai/jobs/info/6b12886a59467c9f3c09b9de?utm_campaign=1056&utm_source=git)** | Lake Forest, CA, United States | On Site | Dec 04 |
+| **[Lowe's Companies, Inc.](https://www.lowes.com)** | **[Government Affairs Intern – Undergraduate Internship - Summer 2027](https://jobright.ai/jobs/info/6af62faba4a5218a07e84215?utm_campaign=1056&utm_source=git)** | Mooresville, NC, United States | On Site | Dec 04 |
 | **[Southern Poverty Law Center](http://www.splcenter.org)** | **[Intern, State Community Organizer, Mississippi State Office (Summer 2027)](https://jobright.ai/jobs/info/6b12839c16fb26a9adf31700?utm_campaign=1056&utm_source=git)** | Jackson, MS, United States | Remote | Dec 04 |
 | **[Arena](https://arena.run/)** | **[Darden Copeland for Congress: Campaign Intern (TN-07)](https://jobright.ai/jobs/info/6b12821b59467c9f3c09b811?utm_campaign=1056&utm_source=git)** | Nashville, TN, United States | On Site | Dec 04 |
 | **[Economic Mobility Pathways - EMPath](https://www.empathways.org/)** | **[Advocacy Intern](https://jobright.ai/jobs/info/6b1273c5ceef8eadd2d74e0f?utm_campaign=1056&utm_source=git)** | Boston, MA, United States | Hybrid | Dec 04 |
@@ -143,8 +145,8 @@ For a complete list, click the following sortable link below:
 | **[Arkansas Children's](https://www.archildrens.org/locations/arkansas-childrens-nw)** | **[Donor Communications Intern- Summer 2027](https://jobright.ai/jobs/info/6af3528080020ca3a897481a?utm_campaign=1056&utm_source=git)** | Little Rock, AR, United States | On Site | Dec 02 |
 | **[North Carolina Department of Agriculture and Consumer Services](http://ncagr.gov)** | **[Intern, Mayor's Office](https://jobright.ai/jobs/info/6af3713c10c7aed77861a820?utm_campaign=1056&utm_source=git)** | Richmond, VA, United States | On Site | Dec 02 |
 | **[Dewey Square Group](http://deweysquare.com)** | **[Latinovations/Public Affairs Intern](https://jobright.ai/jobs/info/6b103e7f9889c880105176fb?utm_campaign=1056&utm_source=git)** | Washington, DC, United States | Hybrid | Dec 02 |
-| **[Bowman Consulting](https://bowman.com)** | **[Right of Way Land Acquisition Intern - Summer 2027](https://jobright.ai/jobs/info/6ad5bf78950ef68d518308a6?utm_campaign=1056&utm_source=git)** | Ormond Beach, FL, United States | On Site | Dec 02 |
-| ↳ | **[Right of Way Land Acquisition Intern - Summer 2027](https://jobright.ai/jobs/info/6ad5c20154bbabbab06ef190?utm_campaign=1056&utm_source=git)** | Boynton Beach, FL, United States | On Site | Dec 02 |
+| **[Bowman Consulting](https://bowman.com)** | **[Right of Way Land Acquisition Intern - Summer 2027](https://jobright.ai/jobs/info/6ad5c20154bbabbab06ef190?utm_campaign=1056&utm_source=git)** | Boynton Beach, FL, United States | On Site | Dec 02 |
+| ↳ | **[Right of Way Land Acquisition Intern - Summer 2027](https://jobright.ai/jobs/info/6ad5c1fab0d1ea25e9f79228?utm_campaign=1056&utm_source=git)** | Ormond Beach, FL, United States | On Site | Dec 02 |
 | **[Houston Endowment](https://www.houstonendowment.org/)** | **[Summer Intern](https://jobright.ai/jobs/info/6af3a212f6053e296fc7ee6d?utm_campaign=1056&utm_source=git)** | Houston, TX, United States | Hybrid | Dec 02 |
 | **[North Carolina Department of Agriculture and Consumer Services](http://ncagr.gov)** | **[Housing and Neighborhood Services Graduate Intern](https://jobright.ai/jobs/info/6b101dcd311724ec505f5f66?utm_campaign=1056&utm_source=git)** | Durham, North Carolina, United States | On Site | Dec 02 |
 | **[Quincy Institute](https://quincyinst.org/)** | **[Middle East Research Internship](https://jobright.ai/jobs/info/6b1016ea9889c8801051676c?utm_campaign=1056&utm_source=git)** | Washington, DC, United States | Remote | Dec 02 |
@@ -155,6 +157,4 @@ For a complete list, click the following sortable link below:
 | **[AARP](http://www.aarp.org)** | **[Advocacy and Outreach Intern](https://jobright.ai/jobs/info/6b0f51c9e67c242f77940c76?utm_campaign=1056&utm_source=git)** | Boise, ID, United States | Hybrid | Dec 01 |
 | **[City of Rochester, MN](https://www.rochestermn.gov)** | **[Internship - Community Development & Transit](https://jobright.ai/jobs/info/6b105c940e58d1ef57a41ed8?utm_campaign=1056&utm_source=git)** | Rochester, MN, United States | On Site | Dec 01 |
 | **[API - American Petroleum Institute](http://www.api.org)** | **[Policy Analysis Intern](https://jobright.ai/jobs/info/6b127490d9699dd7c0d93cfc?utm_campaign=1056&utm_source=git)** | Washington, DC, United States | On Site | Dec 01 |
-| **[American Farm Bureau Federation](http://www.fb.org/)** | **[Economics Intern](https://jobright.ai/jobs/info/6b0f635fadb1c9c7ace6cc79?utm_campaign=1056&utm_source=git)** | Washington, DC, United States | Hybrid | Dec 01 |
-| ↳ | **[Government Affairs Intern](https://jobright.ai/jobs/info/6b0f6348e67c242f77941560?utm_campaign=1056&utm_source=git)** | Washington, DC, United States | Hybrid | Dec 01 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
