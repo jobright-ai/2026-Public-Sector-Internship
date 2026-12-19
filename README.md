@@ -58,6 +58,7 @@ For a complete list, click the following sortable link below:
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
 | **[Carolina Population Center](https://www.cpc.unc.edu)** | **[FERN Intern](https://jobright.ai/jobs/info/6b1735900e5f00f17d06c636?utm_campaign=1056&utm_source=git)** | North Carolina, United States | On Site | May 23 |
+| **[Public Knowledge](http://publicknowledge.org)** | **[Summer 2027 Sherwin Lee Siy Tech Policy Internship](https://jobright.ai/jobs/info/6b2699f58adab3bec560e426?utm_campaign=1056&utm_source=git)** | Washington, DC, United States | Hybrid | Dec 19 |
 | **[State of Maryland](https://jobapscloud.com/MD)** | **[ADMINISTRATOR I Legislative Affairs Intern](https://jobright.ai/jobs/info/6b268596b389ac6326ac59b1?utm_campaign=1056&utm_source=git)** | Linthicum, MD, United States | On Site | Dec 19 |
 | **[WME](https://www.wmeagency.com)** | **[Intern - Impact, Inclusion, & Advocacy](https://jobright.ai/jobs/info/6b267b9414df4cb6e63c93bc?utm_campaign=1056&utm_source=git)** | Beverly Hills, CA, United States | On Site | Dec 19 |
 | **[Food Forward Inc.](http://foodforward.org/)** | **[Community Programs Intern](https://jobright.ai/jobs/info/6b011ed3af6fea8c089b66fb?utm_campaign=1056&utm_source=git)** | North Hollywood, CA, United States | Hybrid | Dec 19 |
@@ -76,9 +77,10 @@ For a complete list, click the following sortable link below:
 | **[Alliance for American Leadership (A4AL)](https://a4al.org)** | **[National Security Policy Intern (Volunteer)](https://jobright.ai/jobs/info/6b25d1438c05d77f41268031?utm_campaign=1056&utm_source=git)** | United States | Remote | Dec 18 |
 | **[Parkland Corporation](https://www.parkland.ca/)** | **[Community & Indigenous Relations Intern (May 2027)](https://jobright.ai/jobs/info/6b25cd598adab3bec560c434?utm_campaign=1056&utm_source=git)** | Burnaby, BC, Canada | On Site | Dec 18 |
 | **[Sunoco LP](https://www.sunocolp.com)** | **[Community & Indigenous Relations Intern (May 2027)](https://jobright.ai/jobs/info/6b25ccf98c05d77f41267eb9?utm_campaign=1056&utm_source=git)** | Burnaby, BC, Canada | On Site | Dec 18 |
-| ↳ | **[Intern - Unbranded Delivered](https://jobright.ai/jobs/info/6b25c6fab389ac6326ac3a29?utm_campaign=1056&utm_source=git)** | Newtown Square, PA, United States | On Site | Dec 18 |
+| **[IMG ARENA](https://www.imgarena.com/about/)** | **[Intern - Impact, Inclusion, & Advocacy](https://jobright.ai/jobs/info/6b2692ce14df4cb6e63c960b?utm_campaign=1056&utm_source=git)** | Beverly Hills, CA, United States | On Site | Dec 18 |
+| **[Sunoco LP](https://www.sunocolp.com)** | **[Intern - Unbranded Delivered](https://jobright.ai/jobs/info/6b25c6fab389ac6326ac3a29?utm_campaign=1056&utm_source=git)** | Newtown Square, PA, United States | On Site | Dec 18 |
 | **[Parkland Corporation](https://www.parkland.ca/)** | **[Intern - Unbranded Delivered](https://jobright.ai/jobs/info/6b25c667095adb9185287e1c?utm_campaign=1056&utm_source=git)** | Newtown Square, PA, United States | On Site | Dec 18 |
-| **[Fellowship of Christian Athletes](http://www.fca.org)** | **[Intern](https://jobright.ai/jobs/info/6aa0a9ada2266b538d231a62?utm_campaign=1056&utm_source=git)** | Kansas City, MO, United States | On Site | Dec 18 |
+| **[Fellowship of Christian Athletes](http://www.fca.org)** | **[Intern](https://jobright.ai/jobs/info/6a6eb9dff5953013637f53cc?utm_campaign=1056&utm_source=git)** | Kansas City, MO, United States | On Site | Dec 18 |
 | **[Southern Poverty Law Center](http://www.splcenter.org)** | **[Intern, Major Gifts and Institutional Giving (Summer 2027)](https://jobright.ai/jobs/info/6b258c5cb389ac6326ac1c3b?utm_campaign=1056&utm_source=git)** | Atlanta, GA, United States | Remote | Dec 18 |
 | **[Americans for Responsible Innovation](https://ari.us)** | **[Summer Policy Intern](https://jobright.ai/jobs/info/6b25bf8814df4cb6e63c7270?utm_campaign=1056&utm_source=git)** | Washington, DC, United States | Hybrid | Dec 18 |
 | **[Valley Bank](https://www.valley.com)** | **[Intern - Corp Social Responsibility](https://jobright.ai/jobs/info/6b25b7bb8c05d77f4126773b?utm_campaign=1056&utm_source=git)** | Morristown, NJ, United States | On Site | Dec 18 |
@@ -91,8 +93,8 @@ For a complete list, click the following sortable link below:
 | **[Common Cause](http://www.commoncause.org/)** | **[Michigan Internship](https://jobright.ai/jobs/info/6b25a7076b78cb6383706eff?utm_campaign=1056&utm_source=git)** | Michigan, United States | Hybrid | Dec 18 |
 | ↳ | **[Legislative Intern](https://jobright.ai/jobs/info/6b25a6f9095adb9185286d5e?utm_campaign=1056&utm_source=git)** | Annapolis, MD, United States | Hybrid | Dec 18 |
 | ↳ | **[Massachusetts Internship](https://jobright.ai/jobs/info/6b25a6f76b78cb6383706efa?utm_campaign=1056&utm_source=git)** | Boston, MA, United States | Hybrid | Dec 18 |
-| ↳ | **[Hawaii Internship](https://jobright.ai/jobs/info/6b25a6f114df4cb6e63c6340?utm_campaign=1056&utm_source=git)** | Hawaii, United States | Hybrid | Dec 18 |
 | ↳ | **[California Internship](https://jobright.ai/jobs/info/6b25a6f18adab3bec560b181?utm_campaign=1056&utm_source=git)** | California, United States | Hybrid | Dec 18 |
+| ↳ | **[Hawaii Internship](https://jobright.ai/jobs/info/6b25a6f114df4cb6e63c6340?utm_campaign=1056&utm_source=git)** | Hawaii, United States | Hybrid | Dec 18 |
 | ↳ | **[Intern](https://jobright.ai/jobs/info/6b25a6f06b78cb6383706ef6?utm_campaign=1056&utm_source=git)** | Colorado, United States | Hybrid | Dec 18 |
 | ↳ | **[Indiana Internship](https://jobright.ai/jobs/info/6b25a6ef14df4cb6e63c633f?utm_campaign=1056&utm_source=git)** | Indianapolis, IN, United States | Hybrid | Dec 18 |
 | **[Meals on Wheels America](https://www.mealsonwheelsamerica.org)** | **[Advocacy and Public Policy Intern](https://jobright.ai/jobs/info/6b259b5b095adb918528671f?utm_campaign=1056&utm_source=git)** | Arlington, VA, United States | Hybrid | Dec 18 |
@@ -155,6 +157,4 @@ For a complete list, click the following sortable link below:
 | ↳ | **[Summer Research Internship (PAID): Data-Driven Research on Critical Minerals Policy](https://jobright.ai/jobs/info/6b24305b79cb96bfd8bf1264?utm_campaign=1056&utm_source=git)** | Washington, DC, United States | On Site | Dec 17 |
 | **[Sandia National Laboratories](http://www.sandia.gov/)** | **[Intern, Clerical Union Undergraduate Year-Round - Exploratory Nuclear Weapon Systems, Onsite](https://jobright.ai/jobs/info/6b2426b8426e365208324549?utm_campaign=1056&utm_source=git)** | Albuquerque, NM, United States | On Site | Dec 17 |
 | **[Commonwealth of Kentucky](https://careers.ky.gov/)** | **[Team Kentucky Internship Program - Health & Family Services - Office of Data Analytics](https://jobright.ai/jobs/info/6afe04fef3e7976cc610b276?utm_campaign=1056&utm_source=git)** | Frankfort, KY, United States | On Site | Dec 17 |
-| ↳ | **[Team Kentucky Internship Program - Health & Family Services - Child Protection Branch](https://jobright.ai/jobs/info/6b0d2e252899ca3847386d34?utm_campaign=1056&utm_source=git)** | Frankfort, KY, United States | On Site | Dec 17 |
-| **[The Aspen Institute](https://www.aspeninstitute.org/programs/digital-equity-accelerator)** | **[Melanie Diaz Energy and Environment Intern](https://jobright.ai/jobs/info/6b240b89e1324869ae9fc52d?utm_campaign=1056&utm_source=git)** | Washington, DC, United States | On Site | Dec 17 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
