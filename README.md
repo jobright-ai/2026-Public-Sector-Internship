@@ -58,6 +58,8 @@ For a complete list, click the following sortable link below:
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
 | **[Carolina Population Center](https://www.cpc.unc.edu)** | **[FERN Intern](https://jobright.ai/jobs/info/6b1735900e5f00f17d06c636?utm_campaign=1056&utm_source=git)** | North Carolina, United States | On Site | May 23 |
+| **[WME](https://www.wmeagency.com)** | **[Intern - Impact, Inclusion, & Advocacy](https://jobright.ai/jobs/info/6b267b9414df4cb6e63c93bc?utm_campaign=1056&utm_source=git)** | Beverly Hills, CA, United States | On Site | Dec 19 |
+| **[Food Forward Inc.](http://foodforward.org/)** | **[Community Programs Intern](https://jobright.ai/jobs/info/6b011ed3af6fea8c089b66fb?utm_campaign=1056&utm_source=git)** | North Hollywood, CA, United States | Hybrid | Dec 19 |
 | **[Amgen](http://www.amgen.com)** | **[Grad Intern – Global Regulatory Policy (Summer 2027)](https://jobright.ai/jobs/info/6b2402aa79cb96bfd8bef611?utm_campaign=1056&utm_source=git)** | United States | Remote | Dec 19 |
 | **[WME Group](https://www.wmeagency.com)** | **[Intern - Impact, Inclusion, & Advocacy](https://jobright.ai/jobs/info/6b265f30095adb9185289a8a?utm_campaign=1056&utm_source=git)** | Beverly Hills, CA, United States | On Site | Dec 19 |
 | **[Westwood Professional Services](http://www.westwoodps.com/)** | **[Community Planning Intern](https://jobright.ai/jobs/info/6a98866ac8ed473c5c764887?utm_campaign=1056&utm_source=git)** | New Orleans, LA, United States | On Site | Dec 19 |
@@ -84,7 +86,7 @@ For a complete list, click the following sortable link below:
 | **[State of Indiana](https://www.in.gov)** | **[Governor's Summer Intern - IDOH - Office of Data and Analytics](https://jobright.ai/jobs/info/6b25b5d3b389ac6326ac3135?utm_campaign=1056&utm_source=git)** | Indianapolis, IN, United States | On Site | Dec 18 |
 | **[Ontario Energy Board](https://oeb.ca)** | **[Co-op Student, Strategy & Transformation](https://jobright.ai/jobs/info/6b259c3e095adb918528682c?utm_campaign=1056&utm_source=git)** | Toronto, ON, Canada | On Site | Dec 18 |
 | **[North Carolina Department of Agriculture and Consumer Services](http://ncagr.gov)** | **[Intern](https://jobright.ai/jobs/info/6b255fe86b78cb638370472d?utm_campaign=1056&utm_source=git)** | Gahanna, OH, United States | On Site | Dec 18 |
-| **[Wildlife Conservation Society](http://www.wcs.org/)** | **[Federal Legislative Intern](https://jobright.ai/jobs/info/6b259a448c05d77f4126659f?utm_campaign=1056&utm_source=git)** | Washington, DC, United States | Remote | Dec 18 |
+| **[Wildlife Conservation Society](http://www.wcs.org/)** | **[Federal Legislative Intern](https://jobright.ai/jobs/info/6b259770095adb9185286402?utm_campaign=1056&utm_source=git)** | Washington, DC, United States | Remote | Dec 18 |
 | **[Common Cause](http://www.commoncause.org/)** | **[Michigan Internship](https://jobright.ai/jobs/info/6b25a7076b78cb6383706eff?utm_campaign=1056&utm_source=git)** | Michigan, United States | Hybrid | Dec 18 |
 | ↳ | **[Legislative Intern](https://jobright.ai/jobs/info/6b25a6f9095adb9185286d5e?utm_campaign=1056&utm_source=git)** | Annapolis, MD, United States | Hybrid | Dec 18 |
 | ↳ | **[Massachusetts Internship](https://jobright.ai/jobs/info/6b25a6f76b78cb6383706efa?utm_campaign=1056&utm_source=git)** | Boston, MA, United States | Hybrid | Dec 18 |
@@ -155,6 +157,4 @@ For a complete list, click the following sortable link below:
 | **[Commonwealth of Kentucky](https://careers.ky.gov/)** | **[Team Kentucky Internship Program - Health & Family Services - Office of Data Analytics](https://jobright.ai/jobs/info/6afa9d1f9f4a6de7cc397777?utm_campaign=1056&utm_source=git)** | Frankfort, KY, United States | On Site | Dec 17 |
 | ↳ | **[Team Kentucky Internship Program - Health & Family Services - Child Protection Branch](https://jobright.ai/jobs/info/6b0d2e252899ca3847386d34?utm_campaign=1056&utm_source=git)** | Frankfort, KY, United States | On Site | Dec 17 |
 | **[The Aspen Institute](https://www.aspeninstitute.org/programs/digital-equity-accelerator)** | **[Melanie Diaz Energy and Environment Intern](https://jobright.ai/jobs/info/6b240b89e1324869ae9fc52d?utm_campaign=1056&utm_source=git)** | Washington, DC, United States | On Site | Dec 17 |
-| **[Jackson](https://www.jackson.com)** | **[Corporate Philanthropy Intern - Lansing - Summer 2027](https://jobright.ai/jobs/info/6aea1f1efc85f3a39433086b?utm_campaign=1056&utm_source=git)** | Lansing, MI, United States | On Site | Dec 17 |
-| **[City of Philadelphia](http://www.phila.gov/)** | **[Policy and Analysis Intern](https://jobright.ai/jobs/info/6b1b2ae262673928271bc9d8?utm_campaign=1056&utm_source=git)** | Philadelphia, Pennsylvania, United States | On Site | Dec 17 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
