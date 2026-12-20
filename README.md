@@ -58,6 +58,7 @@ For a complete list, click the following sortable link below:
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
 | **[Carolina Population Center](https://www.cpc.unc.edu)** | **[FERN Intern](https://jobright.ai/jobs/info/6b1735900e5f00f17d06c636?utm_campaign=1056&utm_source=git)** | North Carolina, United States | On Site | May 23 |
+| **[National Audubon Society](http://www.audubon.org)** | **[Policy Intern – Vermont](https://jobright.ai/jobs/info/6aee20e2d20350c7a5078e63?utm_campaign=1056&utm_source=git)** | Huntington, VT, United States | Hybrid | Dec 20 |
 | **[Energy Transfer](http://www.energytransfer.com)** | **[Intern – Land & Right Of Way](https://jobright.ai/jobs/info/6aa522a7a77a53f5a156fc89?utm_campaign=1056&utm_source=git)** | Houston, TX, United States | On Site | Dec 19 |
 | ↳ | **[Intern - Gov't Public Affairs](https://jobright.ai/jobs/info/6ad67a9e54bbabbab06f88bb?utm_campaign=1056&utm_source=git)** | Newtown Square, PA, United States | On Site | Dec 19 |
 | **[Parkland Corporation](https://www.parkland.ca/)** | **[Community & Indigenous Relations Intern (January or May 2027)](https://jobright.ai/jobs/info/6ac910a3fcdafb60c6a4a95f?utm_campaign=1056&utm_source=git)** | Burnaby, BC, Canada | On Site | Dec 19 |
@@ -96,7 +97,7 @@ For a complete list, click the following sortable link below:
 | **[Milwaukee Bucks Inc.](http://bucks.com)** | **[Community Engagement Intern](https://jobright.ai/jobs/info/6b25b7028c05d77f4126767e?utm_campaign=1056&utm_source=git)** | Milwaukee, WI, United States | On Site | Dec 18 |
 | **[Ontario Energy Board](https://oeb.ca)** | **[Co-op Student, Strategy & Transformation](https://jobright.ai/jobs/info/6b259c3e095adb918528682c?utm_campaign=1056&utm_source=git)** | Toronto, ON, Canada | On Site | Dec 18 |
 | **[North Carolina Department of Agriculture and Consumer Services](http://ncagr.gov)** | **[Intern](https://jobright.ai/jobs/info/6b255fe86b78cb638370472d?utm_campaign=1056&utm_source=git)** | Gahanna, OH, United States | On Site | Dec 18 |
-| **[Wildlife Conservation Society](http://www.wcs.org/)** | **[Federal Legislative Intern](https://jobright.ai/jobs/info/6b259a448c05d77f4126659f?utm_campaign=1056&utm_source=git)** | Washington, DC, United States | Remote | Dec 18 |
+| **[Wildlife Conservation Society](http://www.wcs.org/)** | **[Federal Legislative Intern](https://jobright.ai/jobs/info/6b259770095adb9185286402?utm_campaign=1056&utm_source=git)** | Washington, DC, United States | Remote | Dec 18 |
 | **[Common Cause](http://www.commoncause.org/)** | **[Michigan Internship](https://jobright.ai/jobs/info/6b25a7076b78cb6383706eff?utm_campaign=1056&utm_source=git)** | Michigan, United States | Hybrid | Dec 18 |
 | ↳ | **[Legislative Intern](https://jobright.ai/jobs/info/6b25a6f9095adb9185286d5e?utm_campaign=1056&utm_source=git)** | Annapolis, MD, United States | Hybrid | Dec 18 |
 | ↳ | **[Massachusetts Internship](https://jobright.ai/jobs/info/6b25a6f76b78cb6383706efa?utm_campaign=1056&utm_source=git)** | Boston, MA, United States | Hybrid | Dec 18 |
@@ -156,5 +157,4 @@ For a complete list, click the following sortable link below:
 | **[Alta Planning + Design](http://altaplanning.com/)** | **[Transportation Planning Intern](https://jobright.ai/jobs/info/6b24bab4dede5efba584d06d?utm_campaign=1056&utm_source=git)** | Portland, OR, United States | Hybrid | Dec 17 |
 | **[Clinton Foundation](https://www.clintonfoundation.org/)** | **[Intern, Office of Hillary R. Clinton](https://jobright.ai/jobs/info/6b11d94c16fb26a9adf2ce2d?utm_campaign=1056&utm_source=git)** | New York, NY, United States | Hybrid | Dec 17 |
 | **[Patriot Engineering and Environmental, Inc.](http://patrioteng.com)** | **[2027 Patriot 360 Internship Program](https://jobright.ai/jobs/info/6871d3e506ad7073463c7b79?utm_campaign=1056&utm_source=git)** | Indiana, United States | On Site | Dec 17 |
-| **[ZERO Prostate Cancer](https://linktr.ee/zeroprostatecancer)** | **[Academic Intern - Government Relations & Advocacy](https://jobright.ai/jobs/info/6b2447dde1324869ae9fe8eb?utm_campaign=1056&utm_source=git)** | United States | Remote | Dec 17 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
