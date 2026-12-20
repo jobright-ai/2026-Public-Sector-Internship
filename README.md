@@ -58,6 +58,8 @@ For a complete list, click the following sortable link below:
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
 | **[Carolina Population Center](https://www.cpc.unc.edu)** | **[FERN Intern](https://jobright.ai/jobs/info/6b1735900e5f00f17d06c636?utm_campaign=1056&utm_source=git)** | North Carolina, United States | On Site | May 23 |
+| **[Energy Transfer](http://www.energytransfer.com)** | **[Intern - Government Affairs](https://jobright.ai/jobs/info/6aa52d6aa77a53f5a157000e?utm_campaign=1056&utm_source=git)** | Dallas, TX 75225, United States | On Site | Dec 19 |
+| ↳ | **[Intern - Gov't Public Affairs](https://jobright.ai/jobs/info/6ad67a9e54bbabbab06f88bb?utm_campaign=1056&utm_source=git)** | Newtown Square, PA, United States | On Site | Dec 19 |
 | **[Parkland Corporation](https://www.parkland.ca/)** | **[Community & Indigenous Relations Intern (January or May 2027)](https://jobright.ai/jobs/info/6ac910a3fcdafb60c6a4a95f?utm_campaign=1056&utm_source=git)** | Burnaby, BC, Canada | On Site | Dec 19 |
 | **[Investment Company Institute](http://www.ici.org)** | **[Government Affairs Intern Summer 2027](https://jobright.ai/jobs/info/6b26c1ea8c05d77f4126a4a1?utm_campaign=1056&utm_source=git)** | Washington, DC, United States | Hybrid | Dec 19 |
 | **[Piper Sandler](https://pipersandler.com)** | **[Campus Recruiting – 2027 Public Finance Special District Group Summer Associate  - Houston, TX](https://jobright.ai/jobs/info/6a985ec5dd171c7285791e15?utm_campaign=1056&utm_source=git)** | Houston, TX, United States | On Site | Dec 19 |
@@ -93,12 +95,12 @@ For a complete list, click the following sortable link below:
 | **[Milwaukee Bucks Inc.](http://bucks.com)** | **[Community Engagement Intern](https://jobright.ai/jobs/info/6b25b7028c05d77f4126767e?utm_campaign=1056&utm_source=git)** | Milwaukee, WI, United States | On Site | Dec 18 |
 | **[Ontario Energy Board](https://oeb.ca)** | **[Co-op Student, Strategy & Transformation](https://jobright.ai/jobs/info/6b259c3e095adb918528682c?utm_campaign=1056&utm_source=git)** | Toronto, ON, Canada | On Site | Dec 18 |
 | **[North Carolina Department of Agriculture and Consumer Services](http://ncagr.gov)** | **[Intern](https://jobright.ai/jobs/info/6b255fe86b78cb638370472d?utm_campaign=1056&utm_source=git)** | Gahanna, OH, United States | On Site | Dec 18 |
-| **[Wildlife Conservation Society](http://www.wcs.org/)** | **[Federal Legislative Intern](https://jobright.ai/jobs/info/6b259a448c05d77f4126659f?utm_campaign=1056&utm_source=git)** | Washington, DC, United States | Remote | Dec 18 |
+| **[Wildlife Conservation Society](http://www.wcs.org/)** | **[Federal Legislative Intern](https://jobright.ai/jobs/info/6b259770095adb9185286402?utm_campaign=1056&utm_source=git)** | Washington, DC, United States | Remote | Dec 18 |
 | **[Common Cause](http://www.commoncause.org/)** | **[Michigan Internship](https://jobright.ai/jobs/info/6b25a7076b78cb6383706eff?utm_campaign=1056&utm_source=git)** | Michigan, United States | Hybrid | Dec 18 |
 | ↳ | **[Legislative Intern](https://jobright.ai/jobs/info/6b25a6f9095adb9185286d5e?utm_campaign=1056&utm_source=git)** | Annapolis, MD, United States | Hybrid | Dec 18 |
 | ↳ | **[Massachusetts Internship](https://jobright.ai/jobs/info/6b25a6f76b78cb6383706efa?utm_campaign=1056&utm_source=git)** | Boston, MA, United States | Hybrid | Dec 18 |
-| ↳ | **[Hawaii Internship](https://jobright.ai/jobs/info/6b25a6f114df4cb6e63c6340?utm_campaign=1056&utm_source=git)** | Hawaii, United States | Hybrid | Dec 18 |
 | ↳ | **[California Internship](https://jobright.ai/jobs/info/6b25a6f18adab3bec560b181?utm_campaign=1056&utm_source=git)** | California, United States | Hybrid | Dec 18 |
+| ↳ | **[Hawaii Internship](https://jobright.ai/jobs/info/6b25a6f114df4cb6e63c6340?utm_campaign=1056&utm_source=git)** | Hawaii, United States | Hybrid | Dec 18 |
 | ↳ | **[Intern](https://jobright.ai/jobs/info/6b25a6f06b78cb6383706ef6?utm_campaign=1056&utm_source=git)** | Colorado, United States | Hybrid | Dec 18 |
 | ↳ | **[Indiana Internship](https://jobright.ai/jobs/info/6b25a6ef14df4cb6e63c633f?utm_campaign=1056&utm_source=git)** | Indianapolis, IN, United States | Hybrid | Dec 18 |
 | **[Meals on Wheels America](https://www.mealsonwheelsamerica.org)** | **[Advocacy and Public Policy Intern](https://jobright.ai/jobs/info/6b259b5b095adb918528671f?utm_campaign=1056&utm_source=git)** | Arlington, VA, United States | Hybrid | Dec 18 |
@@ -155,6 +157,4 @@ For a complete list, click the following sortable link below:
 | **[Patriot Engineering and Environmental, Inc.](http://patrioteng.com)** | **[2027 Patriot 360 Internship Program](https://jobright.ai/jobs/info/6871d3e506ad7073463c7b79?utm_campaign=1056&utm_source=git)** | Indiana, United States | On Site | Dec 17 |
 | **[ZERO Prostate Cancer](https://linktr.ee/zeroprostatecancer)** | **[Academic Intern - Government Relations & Advocacy](https://jobright.ai/jobs/info/6b2447dde1324869ae9fe8eb?utm_campaign=1056&utm_source=git)** | United States | Remote | Dec 17 |
 | **[Resources for the Future](http://www.rff.org/)** | **[Summer Research Internship (PAID): Data-Driven Research on Critical Minerals Policy](https://jobright.ai/jobs/info/6b24312f155d4348d2e2cf83?utm_campaign=1056&utm_source=git)** | Washington, DC, United States | On Site | Dec 17 |
-| ↳ | **[Summer Research Internship (PAID): Insurance Costs in the Public Housing Sector](https://jobright.ai/jobs/info/6b2431294f423626a864d2f3?utm_campaign=1056&utm_source=git)** | Washington, DC, United States | On Site | Dec 17 |
-| **[Commonwealth of Kentucky](https://careers.ky.gov/)** | **[Team Kentucky Internship Program - Health & Family Services - Division of Family Support](https://jobright.ai/jobs/info/6afa9d219331e23f79cdd943?utm_campaign=1056&utm_source=git)** | Frankfort, KY, United States | On Site | Dec 17 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
