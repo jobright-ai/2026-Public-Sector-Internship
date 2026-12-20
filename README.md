@@ -58,6 +58,7 @@ For a complete list, click the following sortable link below:
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
 | **[Carolina Population Center](https://www.cpc.unc.edu)** | **[FERN Intern](https://jobright.ai/jobs/info/6b1735900e5f00f17d06c636?utm_campaign=1056&utm_source=git)** | North Carolina, United States | On Site | May 23 |
+| **[Parkland Corporation](https://www.parkland.ca/)** | **[Community & Indigenous Relations Intern (January or May 2027)](https://jobright.ai/jobs/info/6ac910a3fcdafb60c6a4a95f?utm_campaign=1056&utm_source=git)** | Burnaby, BC, Canada | On Site | Dec 19 |
 | **[Investment Company Institute](http://www.ici.org)** | **[Government Affairs Intern Summer 2027](https://jobright.ai/jobs/info/6b26c1ea8c05d77f4126a4a1?utm_campaign=1056&utm_source=git)** | Washington, DC, United States | Hybrid | Dec 19 |
 | **[Piper Sandler](https://pipersandler.com)** | **[Campus Recruiting – 2027 Public Finance Special District Group Summer Associate  - Houston, TX](https://jobright.ai/jobs/info/6a985ec5dd171c7285791e15?utm_campaign=1056&utm_source=git)** | Houston, TX, United States | On Site | Dec 19 |
 | **[AstraZeneca](https://www.astrazeneca.com)** | **[Implementation Science & Policy Intern, Master's-PhD Level](https://jobright.ai/jobs/info/6b2582f4095adb9185285af7?utm_campaign=1056&utm_source=git)** | Wilmington, DE, United States | On Site | Dec 19 |
@@ -83,7 +84,7 @@ For a complete list, click the following sortable link below:
 | **[City of West Jordan](https://www.westjordan.utah.gov/)** | **[Public Admin Intern](https://jobright.ai/jobs/info/6b26f4168c05d77f4126aa48?utm_campaign=1056&utm_source=git)** | United States | On Site | Dec 18 |
 | **[Sunoco LP](https://www.sunocolp.com)** | **[Intern - Unbranded Delivered](https://jobright.ai/jobs/info/6b25c6fab389ac6326ac3a29?utm_campaign=1056&utm_source=git)** | Newtown Square, PA, United States | On Site | Dec 18 |
 | **[Parkland Corporation](https://www.parkland.ca/)** | **[Intern - Unbranded Delivered](https://jobright.ai/jobs/info/6b25c667095adb9185287e1c?utm_campaign=1056&utm_source=git)** | Newtown Square, PA, United States | On Site | Dec 18 |
-| **[Fellowship of Christian Athletes](http://www.fca.org)** | **[Intern](https://jobright.ai/jobs/info/6a72bfb6e2b7476e7b2146a2?utm_campaign=1056&utm_source=git)** | Kansas City, MO, United States | On Site | Dec 18 |
+| **[Fellowship of Christian Athletes](http://www.fca.org)** | **[Intern](https://jobright.ai/jobs/info/6a6eb9dff5953013637f53cc?utm_campaign=1056&utm_source=git)** | Kansas City, MO, United States | On Site | Dec 18 |
 | **[Southern Poverty Law Center](http://www.splcenter.org)** | **[Intern, Major Gifts and Institutional Giving (Summer 2027)](https://jobright.ai/jobs/info/6b258c5cb389ac6326ac1c3b?utm_campaign=1056&utm_source=git)** | Atlanta, GA, United States | Remote | Dec 18 |
 | **[Americans for Responsible Innovation](https://ari.us)** | **[Summer Policy Intern](https://jobright.ai/jobs/info/6b25bf8814df4cb6e63c7270?utm_campaign=1056&utm_source=git)** | Washington, DC, United States | Hybrid | Dec 18 |
 | **[State of Indiana](https://www.in.gov)** | **[Governor's Summer Intern - IDOH - Office of Data and Analytics](https://jobright.ai/jobs/info/6b26ec21b389ac6326ac6503?utm_campaign=1056&utm_source=git)** | Indianapolis, IN, United States | On Site | Dec 18 |
@@ -96,8 +97,8 @@ For a complete list, click the following sortable link below:
 | **[Common Cause](http://www.commoncause.org/)** | **[Michigan Internship](https://jobright.ai/jobs/info/6b25a7076b78cb6383706eff?utm_campaign=1056&utm_source=git)** | Michigan, United States | Hybrid | Dec 18 |
 | ↳ | **[Legislative Intern](https://jobright.ai/jobs/info/6b25a6f9095adb9185286d5e?utm_campaign=1056&utm_source=git)** | Annapolis, MD, United States | Hybrid | Dec 18 |
 | ↳ | **[Massachusetts Internship](https://jobright.ai/jobs/info/6b25a6f76b78cb6383706efa?utm_campaign=1056&utm_source=git)** | Boston, MA, United States | Hybrid | Dec 18 |
-| ↳ | **[California Internship](https://jobright.ai/jobs/info/6b25a6f18adab3bec560b181?utm_campaign=1056&utm_source=git)** | California, United States | Hybrid | Dec 18 |
 | ↳ | **[Hawaii Internship](https://jobright.ai/jobs/info/6b25a6f114df4cb6e63c6340?utm_campaign=1056&utm_source=git)** | Hawaii, United States | Hybrid | Dec 18 |
+| ↳ | **[California Internship](https://jobright.ai/jobs/info/6b25a6f18adab3bec560b181?utm_campaign=1056&utm_source=git)** | California, United States | Hybrid | Dec 18 |
 | ↳ | **[Intern](https://jobright.ai/jobs/info/6b25a6f06b78cb6383706ef6?utm_campaign=1056&utm_source=git)** | Colorado, United States | Hybrid | Dec 18 |
 | ↳ | **[Indiana Internship](https://jobright.ai/jobs/info/6b25a6ef14df4cb6e63c633f?utm_campaign=1056&utm_source=git)** | Indianapolis, IN, United States | Hybrid | Dec 18 |
 | **[Meals on Wheels America](https://www.mealsonwheelsamerica.org)** | **[Advocacy and Public Policy Intern](https://jobright.ai/jobs/info/6b259b5b095adb918528671f?utm_campaign=1056&utm_source=git)** | Arlington, VA, United States | Hybrid | Dec 18 |
@@ -156,5 +157,4 @@ For a complete list, click the following sortable link below:
 | **[Resources for the Future](http://www.rff.org/)** | **[Summer Research Internship (PAID): Data-Driven Research on Critical Minerals Policy](https://jobright.ai/jobs/info/6b24312f155d4348d2e2cf83?utm_campaign=1056&utm_source=git)** | Washington, DC, United States | On Site | Dec 17 |
 | ↳ | **[Summer Research Internship (PAID): Insurance Costs in the Public Housing Sector](https://jobright.ai/jobs/info/6b2431294f423626a864d2f3?utm_campaign=1056&utm_source=git)** | Washington, DC, United States | On Site | Dec 17 |
 | **[Commonwealth of Kentucky](https://careers.ky.gov/)** | **[Team Kentucky Internship Program - Health & Family Services - Division of Family Support](https://jobright.ai/jobs/info/6afa9d219331e23f79cdd943?utm_campaign=1056&utm_source=git)** | Frankfort, KY, United States | On Site | Dec 17 |
-| **[Resources for the Future](http://www.rff.org/)** | **[Summer Research Internship (PAID): Insurance Costs in the Public Housing Sector](https://jobright.ai/jobs/info/6b243083155d4348d2e2cf50?utm_campaign=1056&utm_source=git)** | Washington, DC, United States | On Site | Dec 17 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
