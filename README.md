@@ -58,6 +58,7 @@ For a complete list, click the following sortable link below:
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
 | **[Carolina Population Center](https://www.cpc.unc.edu)** | **[FERN Intern](https://jobright.ai/jobs/info/6b1735900e5f00f17d06c636?utm_campaign=1056&utm_source=git)** | North Carolina, United States | On Site | May 23 |
+| **[Phoenix Zoo](http://phoenixzoo.org/)** | **[Conservation Intern (Summer)](https://jobright.ai/jobs/info/6b28ea8b14df4cb6e63ce425?utm_campaign=1056&utm_source=git)** | Phoenix, AZ, United States | On Site | Dec 21 |
 | **[North Carolina Department of Agriculture and Consumer Services](http://ncagr.gov)** | **[Community Development Intern (Building Services)](https://jobright.ai/jobs/info/6b28e3dc14df4cb6e63ce2ed?utm_campaign=1056&utm_source=git)** | Mountain View, CA, United States | On Site | Dec 21 |
 | ↳ | **[Community Development Intern (Planning)](https://jobright.ai/jobs/info/6b28e3d8095adb918528ea3a?utm_campaign=1056&utm_source=git)** | Mountain View, CA, United States | On Site | Dec 21 |
 | **[HR&A Advisors](http://www.hraadvisors.com)** | **[2027 Summer Analyst Internship, Housing Affordability](https://jobright.ai/jobs/info/6b0757462c2b1d2eebe142e3?utm_campaign=1056&utm_source=git)** | Atlanta, GA, United States | On Site | Dec 20 |
@@ -126,8 +127,8 @@ For a complete list, click the following sortable link below:
 | **[Common Cause](http://www.commoncause.org/)** | **[Michigan Internship](https://jobright.ai/jobs/info/6b25a7076b78cb6383706eff?utm_campaign=1056&utm_source=git)** | Michigan, United States | Hybrid | Dec 18 |
 | ↳ | **[Legislative Intern](https://jobright.ai/jobs/info/6b25a6f9095adb9185286d5e?utm_campaign=1056&utm_source=git)** | Annapolis, MD, United States | Hybrid | Dec 18 |
 | ↳ | **[Massachusetts Internship](https://jobright.ai/jobs/info/6b25a6f76b78cb6383706efa?utm_campaign=1056&utm_source=git)** | Boston, MA, United States | Hybrid | Dec 18 |
-| ↳ | **[Hawaii Internship](https://jobright.ai/jobs/info/6b25a6f114df4cb6e63c6340?utm_campaign=1056&utm_source=git)** | Hawaii, United States | Hybrid | Dec 18 |
 | ↳ | **[California Internship](https://jobright.ai/jobs/info/6b25a6f18adab3bec560b181?utm_campaign=1056&utm_source=git)** | California, United States | Hybrid | Dec 18 |
+| ↳ | **[Hawaii Internship](https://jobright.ai/jobs/info/6b25a6f114df4cb6e63c6340?utm_campaign=1056&utm_source=git)** | Hawaii, United States | Hybrid | Dec 18 |
 | ↳ | **[Intern](https://jobright.ai/jobs/info/6b25a6f06b78cb6383706ef6?utm_campaign=1056&utm_source=git)** | Colorado, United States | Hybrid | Dec 18 |
 | ↳ | **[Indiana Internship](https://jobright.ai/jobs/info/6b25a6ef14df4cb6e63c633f?utm_campaign=1056&utm_source=git)** | Indianapolis, IN, United States | Hybrid | Dec 18 |
 | **[Meals on Wheels America](https://www.mealsonwheelsamerica.org)** | **[Advocacy and Public Policy Intern](https://jobright.ai/jobs/info/6b259b5b095adb918528671f?utm_campaign=1056&utm_source=git)** | Arlington, VA, United States | Hybrid | Dec 18 |
@@ -156,5 +157,4 @@ For a complete list, click the following sortable link below:
 | **[Federal Reserve Bank of San Francisco](http://www.frbsf.org)** | **[Federal Reserve Summer 2027 Community Development Internship](https://jobright.ai/jobs/info/6ab2c6cc326574570a003097?utm_campaign=1056&utm_source=git)** | Richmond, VA, United States | On Site | Dec 18 |
 | **[The Toro Company](https://www.thetorocompany.com)** | **[Community Impact Intern - The Toro Company](https://jobright.ai/jobs/info/6b05be0b2cb8a4d8561c63b6?utm_campaign=1056&utm_source=git)** | Bloomington, MN, United States | On Site | Dec 18 |
 | **[Corsair](http://www.corsair.com)** | **[Sustainability & Environmental Affairs Intern](https://jobright.ai/jobs/info/6b24ef9ae7d9e251c4d7d02f?utm_campaign=1056&utm_source=git)** | Atlanta, GA, United States | On Site | Dec 18 |
-| **[Providence House](https://www.provhouse.org)** | **[Social Work Intake Intern](https://jobright.ai/jobs/info/6b24d8a8ef63d04a8aec8a1e?utm_campaign=1056&utm_source=git)** | Cleveland, OH, United States | On Site | Dec 17 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
