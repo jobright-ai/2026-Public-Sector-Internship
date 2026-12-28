@@ -57,6 +57,8 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Sutter Health](http://www.sutterhealth.org)** | **[Administrative Healthcare Summer Intern (Graduate Level)](https://jobright.ai/jobs/info/6afa73871465de0d45f86580?utm_campaign=1056&utm_source=git)** | Sacramento, CA, United States | On Site | Dec 28 |
+| **[Sompo](https://www.sompo-intl.com/)** | **[Crop Insurance Intern](https://jobright.ai/jobs/info/6af39eae10c7aed77861c9ad?utm_campaign=1056&utm_source=git)** | Fargo, ND, United States | On Site | Dec 28 |
 | **[Alliance for American Leadership (A4AL)](https://a4al.org)** | **[National Security Policy Intern (Volunteer)](https://jobright.ai/jobs/info/6b321bb32b2cc6cccfe78394?utm_campaign=1056&utm_source=git)** | New York, NY, United States | Remote | Dec 28 |
 | **[Commonwealth of Kentucky](https://careers.ky.gov/)** | **[Team Kentucky Internship Program - Energy & Environment - Office of Energy Policy](https://jobright.ai/jobs/info/6afb62097d1820d918c29d39?utm_campaign=1056&utm_source=git)** | Frankfort, KY, United States | On Site | Dec 27 |
 | ↳ | **[Team Kentucky Internship Program - Energy & Environment - Office of Kentucky Nature Preserves](https://jobright.ai/jobs/info/6afb62087d1820d918c29d38?utm_campaign=1056&utm_source=git)** | Frankfort, KY, United States | On Site | Dec 27 |
@@ -118,10 +120,10 @@ For a complete list, click the following sortable link below:
 | ↳ | **[Summer Intern, Immigration: Hemispheric Migration](https://jobright.ai/jobs/info/6b1a0ffae7b99e06befc3b76?utm_campaign=1056&utm_source=git)** | Washington, D.C., United States | On Site | Dec 23 |
 | ↳ | **[Summer Intern, Sycamore & Oak: Community Engagement](https://jobright.ai/jobs/info/6b1a19dbb93830dd54935341?utm_campaign=1056&utm_source=git)** | Washington, D.C., United States | On Site | Dec 23 |
 | ↳ | **[Summer Intern, E Pluribus Unum: Accelerator Cities](https://jobright.ai/jobs/info/6b1ac7e7b24cbc6d68329f36?utm_campaign=1056&utm_source=git)** | New Orleans, LA, United States | On Site | Dec 23 |
-| ↳ | **[Summer Intern, Philanthropy: Global Health & Opportunity](https://jobright.ai/jobs/info/6b1ac7b5b24cbc6d68329f2a?utm_campaign=1056&utm_source=git)** | Palo Alto, CA, United States | On Site | Dec 23 |
 | ↳ | **[Summer Intern, Policy & Government Affairs: Climate and Energy](https://jobright.ai/jobs/info/6b1a0970488581ad6430d5bc?utm_campaign=1056&utm_source=git)** | Washington, D.C., United States | On Site | Dec 23 |
-| ↳ | **[Summer Intern, Political](https://jobright.ai/jobs/info/6b1a0ecb6b164086759143bc?utm_campaign=1056&utm_source=git)** | Washington, D.C., United States | On Site | Dec 23 |
+| ↳ | **[Summer Intern, Philanthropy: Global Health & Opportunity](https://jobright.ai/jobs/info/6b1ac7b5b24cbc6d68329f2a?utm_campaign=1056&utm_source=git)** | Palo Alto, CA, United States | On Site | Dec 23 |
 | ↳ | **[Summer Intern, Philanthropy: Social Innovation](https://jobright.ai/jobs/info/6b1a0e8ca6d9897b41ee9a21?utm_campaign=1056&utm_source=git)** | Palo Alto, CA, United States | On Site | Dec 23 |
+| ↳ | **[Summer Intern, Political](https://jobright.ai/jobs/info/6b1a0ecb6b164086759143bc?utm_campaign=1056&utm_source=git)** | Washington, D.C., United States | On Site | Dec 23 |
 | ↳ | **[Summer Intern, Policy & Government Affairs: State and Federal Policy](https://jobright.ai/jobs/info/6b1a14d7b5b265c4efdba167?utm_campaign=1056&utm_source=git)** | Washington, D.C., United States | On Site | Dec 23 |
 | **[SEI](https://www.seiinc.org)** | **[Outreach Specialist](https://jobright.ai/jobs/info/6b2c55583e6a59afa76cd70f?utm_campaign=1056&utm_source=git)** | Oakland, CA, United States | Hybrid | Dec 23 |
 | **[State of Indiana](https://www.in.gov)** | **[Governor's Summer Intern - DOR - Business Systems Support](https://jobright.ai/jobs/info/6b2cda9ac470f06583e47405?utm_campaign=1056&utm_source=git)** | Indianapolis, IN, United States | On Site | Dec 23 |
@@ -129,15 +131,15 @@ For a complete list, click the following sortable link below:
 | **[City of Sioux Falls](https://siouxfalls.com)** | **[Ascend Intern - City Planning](https://jobright.ai/jobs/info/6b09cb1baaf0c31c7c9700a0?utm_campaign=1056&utm_source=git)** | Sioux Falls, SD, United States | On Site | Dec 23 |
 | **[Field Museum](https://www.fieldmuseum.org)** | **[Government Affairs & Sponsored Programs Intern](https://jobright.ai/jobs/info/6b2c4811c59bb841665fcd4f?utm_campaign=1056&utm_source=git)** | Chicago, IL, United States | On Site | Dec 23 |
 | **[EdTrust-West](http://edtrustwest.org/)** | **[P-12 Data & Policy Intern](https://jobright.ai/jobs/info/6b2c46da7906d2159fe4a13c?utm_campaign=1056&utm_source=git)** | Washington, DC, United States | On Site | Dec 23 |
-| **[Self-Help Credit Union](https://www.self-help.org/)** | **[Community Engagement Strategy and Research Intern](https://jobright.ai/jobs/info/6b29a8d914df4cb6e63d2f15?utm_campaign=1056&utm_source=git)** | Jacksonville, FL, United States | On Site | Dec 23 |
-| ↳ | **[Community Engagement Strategy and Research Intern](https://jobright.ai/jobs/info/6b29a8d114df4cb6e63d2f0a?utm_campaign=1056&utm_source=git)** | Charlotte, NC, United States | On Site | Dec 23 |
-| ↳ | **[Community Engagement Strategy and Research Intern](https://jobright.ai/jobs/info/6b29a8d78adab3bec5617848?utm_campaign=1056&utm_source=git)** | Tallahassee, FL, United States | On Site | Dec 23 |
-| ↳ | **[Community Engagement Strategy & Research Intern ](https://jobright.ai/jobs/info/6b2ad9602c400b47be4a39c6?utm_campaign=1056&utm_source=git)** | Pasco, WA, United States | On Site | Dec 23 |
-| ↳ | **[Community Engagement Strategy and Research Intern](https://jobright.ai/jobs/info/6b2c31dfc59bb841665fc536?utm_campaign=1056&utm_source=git)** | Wilmington, NC, United States | On Site | Dec 23 |
-| ↳ | **[Community Engagement Strategy and Research Intern](https://jobright.ai/jobs/info/6b29a8e714df4cb6e63d2f27?utm_campaign=1056&utm_source=git)** | Raleigh, NC, United States | On Site | Dec 23 |
-| ↳ | **[Community Engagement Strategy and Research Intern](https://jobright.ai/jobs/info/6b29a8d08c05d77f4127343b?utm_campaign=1056&utm_source=git)** | Summerville, SC, United States | On Site | Dec 23 |
-| ↳ | **[Community Engagement Strategy and Research Intern](https://jobright.ai/jobs/info/6b29a8d46b78cb6383713697?utm_campaign=1056&utm_source=git)** | Miami Springs, FL, United States | On Site | Dec 23 |
+| **[Self-Help Credit Union](https://www.self-help.org/)** | **[Community Engagement Strategy and Research Intern](https://jobright.ai/jobs/info/6b29a8e714df4cb6e63d2f27?utm_campaign=1056&utm_source=git)** | Raleigh, NC, United States | On Site | Dec 23 |
 | ↳ | **[Community Engagement Strategy and Research Intern](https://jobright.ai/jobs/info/6b29a8db095adb91852934fc?utm_campaign=1056&utm_source=git)** | DeLand, FL, United States | On Site | Dec 23 |
+| ↳ | **[Community Engagement Strategy and Research Intern](https://jobright.ai/jobs/info/6b29a8d78adab3bec5617848?utm_campaign=1056&utm_source=git)** | Tallahassee, FL, United States | On Site | Dec 23 |
+| ↳ | **[Community Engagement Strategy and Research Intern](https://jobright.ai/jobs/info/6b29a8d08c05d77f4127343b?utm_campaign=1056&utm_source=git)** | Summerville, SC, United States | On Site | Dec 23 |
+| ↳ | **[Community Engagement Strategy & Research Intern ](https://jobright.ai/jobs/info/6b2ad9602c400b47be4a39c6?utm_campaign=1056&utm_source=git)** | Pasco, WA, United States | On Site | Dec 23 |
+| ↳ | **[Community Engagement Strategy and Research Intern](https://jobright.ai/jobs/info/6b29a8d914df4cb6e63d2f15?utm_campaign=1056&utm_source=git)** | Jacksonville, FL, United States | On Site | Dec 23 |
+| ↳ | **[Community Engagement Strategy and Research Intern](https://jobright.ai/jobs/info/6b29a8d114df4cb6e63d2f0a?utm_campaign=1056&utm_source=git)** | Charlotte, NC, United States | On Site | Dec 23 |
+| ↳ | **[Community Engagement Strategy and Research Intern](https://jobright.ai/jobs/info/6b29a8d46b78cb6383713697?utm_campaign=1056&utm_source=git)** | Miami Springs, FL, United States | On Site | Dec 23 |
+| ↳ | **[Community Engagement Strategy and Research Intern](https://jobright.ai/jobs/info/6b2c31dfc59bb841665fc536?utm_campaign=1056&utm_source=git)** | Wilmington, NC, United States | On Site | Dec 23 |
 | **[SEI](https://www.seiinc.org)** | **[Sustainability Operations Associate](https://jobright.ai/jobs/info/6b2c328c8933287d3733888c?utm_campaign=1056&utm_source=git)** | Olympia, WA, United States | On Site | Dec 23 |
 | **[Public Policy Institute of California](http://ppic.org)** | **[Summer Fellow - The Reach of California’s Universal Meals Program](https://jobright.ai/jobs/info/6b2c1a77b9c5ea21ace0b19d?utm_campaign=1056&utm_source=git)** | San Francisco, CA, United States | Remote | Dec 23 |
 | ↳ | **[Project 2: Water Policy and Management in California](https://jobright.ai/jobs/info/6b2c1a707906d2159fe48c1a?utm_campaign=1056&utm_source=git)** | San Francisco, CA, United States | Remote | Dec 23 |
@@ -155,6 +157,4 @@ For a complete list, click the following sortable link below:
 | **[The Port of Virginia](https://www.portofvirginia.com/)** | **[Intern - Government Affairs](https://jobright.ai/jobs/info/6b2bd5a57906d2159fe46b78?utm_campaign=1056&utm_source=git)** | Norfolk, VA, United States | On Site | Dec 23 |
 | **[Public Policy Institute of California](http://ppic.org)** | **[Project 6: CalCivics Initiative: From Research to Civic Learning](https://jobright.ai/jobs/info/6b30eddd241a73c892d46078?utm_campaign=1056&utm_source=git)** | San Francisco, CA, United States | Remote | Dec 23 |
 | **[Simon Wiesenthal Center](http://www.wiesenthal.com)** | **[NextGen Leaders Program Summer 2027 College Internship](https://jobright.ai/jobs/info/6b2bc4c2c59bb841665f9364?utm_campaign=1056&utm_source=git)** | Los Angeles, CA, United States | On Site | Dec 23 |
-| **[Idaho National Laboratory](https://inl.gov)** | **[Special Activities Office Intern - Summer 2027](https://jobright.ai/jobs/info/6b2c4c108933287d373392ab?utm_campaign=1056&utm_source=git)** | Idaho Falls, ID, United States | On Site | Dec 23 |
-| **[Amgen](http://www.amgen.com)** | **[Grad Intern – Global Regulatory Policy (Summer 2027)](https://jobright.ai/jobs/info/6b2402aa79cb96bfd8bef611?utm_campaign=1056&utm_source=git)** | United States | Remote | Dec 23 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
