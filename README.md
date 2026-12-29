@@ -57,10 +57,16 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
-| **[N.C. Department of Information Technology](https://it.nc.gov)** | **[Legislative 2027 Summer Intern](https://jobright.ai/jobs/info/6b201c9ab60c288f0739b297?utm_campaign=1056&utm_source=git)** | North Carolina, United States | Hybrid | Dec 29 |
-| ↳ | **[Domestic Violence Commission Intern](https://jobright.ai/jobs/info/6b16f373de7588c096cadea6?utm_campaign=1056&utm_source=git)** | North Carolina, United States | On Site | Dec 29 |
+| **[N.C. Department of Information Technology](https://it.nc.gov)** | **[Wildlife Conservation Program Evaluation Intern](https://jobright.ai/jobs/info/6b170e36846376c5e53c7b4e?utm_campaign=1056&utm_source=git)** | North Carolina, United States | On Site | Dec 29 |
+| ↳ | **[Workforce Development Policy Intern](https://jobright.ai/jobs/info/6b16f36fde7588c096cade8f?utm_campaign=1056&utm_source=git)** | North Carolina, United States | Hybrid | Dec 29 |
+| ↳ | **[Office of Governor Josh Stein - Office of Constituent Engagement (OCE) Intern](https://jobright.ai/jobs/info/6b29cd12095adb9185294afd?utm_campaign=1056&utm_source=git)** | Mecklenburg County, NC, United States | On Site | Dec 29 |
+| ↳ | **[Office of Governor Josh Stein - Research Intern](https://jobright.ai/jobs/info/6b29ccfc8adab3bec5618e01?utm_campaign=1056&utm_source=git)** | Mecklenburg County, NC, United States | On Site | Dec 29 |
+| ↳ | **[Office of Governor Josh Stein - Policy Intern](https://jobright.ai/jobs/info/6b29cd0db389ac6326ad067f?utm_campaign=1056&utm_source=git)** | Mecklenburg County, NC, United States | On Site | Dec 29 |
+| ↳ | **[Policy Research - Post- Closure Care for Solid Waste Management Facilities Intern](https://jobright.ai/jobs/info/6b170e33b9f85466568f290e?utm_campaign=1056&utm_source=git)** | North Carolina, United States | Hybrid | Dec 29 |
+| ↳ | **[Legislative 2027 Summer Intern](https://jobright.ai/jobs/info/6b201c9ab60c288f0739b297?utm_campaign=1056&utm_source=git)** | North Carolina, United States | Hybrid | Dec 29 |
 | ↳ | **[Volunteer NC Intern](https://jobright.ai/jobs/info/6b29cd146b78cb6383714d18?utm_campaign=1056&utm_source=git)** | Mecklenburg County, NC, United States | On Site | Dec 29 |
 | ↳ | **[Council for Women Intern](https://jobright.ai/jobs/info/6b16f37f0e5f00f17d069541?utm_campaign=1056&utm_source=git)** | Wake County, North Carolina, United States | On Site | Dec 29 |
+| ↳ | **[Domestic Violence Commission Intern](https://jobright.ai/jobs/info/6b16f373de7588c096cadea6?utm_campaign=1056&utm_source=git)** | North Carolina, United States | On Site | Dec 29 |
 | ↳ | **[Energy & Infrastructure Intern](https://jobright.ai/jobs/info/6b16f356cdbb1ec8fa4a9b52?utm_campaign=1056&utm_source=git)** | Wake County, NC, United States of America | Hybrid | Dec 29 |
 | ↳ | **[Boards & Commissions 2027 Summer Intern](https://jobright.ai/jobs/info/6b29cd0a14df4cb6e63d449b?utm_campaign=1056&utm_source=git)** | Mecklenburg County, NC, United States | On Site | Dec 29 |
 | ↳ | **[Digital 2027 Summer Intern](https://jobright.ai/jobs/info/6b170e41b9f85466568f2914?utm_campaign=1056&utm_source=git)** | North Carolina, United States | Hybrid | Dec 29 |
@@ -79,8 +85,8 @@ For a complete list, click the following sortable link below:
 | **[National Immigrant Justice Center](https://immigrantjustice.org/)** | **[Summer Intern Detention Project, NIJC](https://jobright.ai/jobs/info/6b0fbd5e5f38f8f66eaa2db3?utm_campaign=1056&utm_source=git)** | Chicago, IL, United States | Hybrid | Dec 28 |
 | **[Alliance for American Leadership (A4AL)](https://a4al.org)** | **[Legisaltive Intern (Volunteer)](https://jobright.ai/jobs/info/6b32b10976ff64cd1eb517b5?utm_campaign=1056&utm_source=git)** | Washington, DC, United States | Remote | Dec 28 |
 | **[United Therapeutics Corporation](http://www.unither.com)** | **[Co-op - Government Affairs](https://jobright.ai/jobs/info/6b32a2e94eb7c84abddb1a3c?utm_campaign=1056&utm_source=git)** | Silver Spring, MD, United States | On Site | Dec 28 |
-| **[Markel](https://www.markel.com)** | **[Program Services Associate - State National](https://jobright.ai/jobs/info/6afe1f4cf3e7976cc610c19f?utm_campaign=1056&utm_source=git)** | Bedford, TX, United States | On Site | Dec 28 |
-| ↳ | **[Program Service Associate - State National](https://jobright.ai/jobs/info/6afe1f52f3e7976cc610c1a9?utm_campaign=1056&utm_source=git)** | Bedford, TX, United States | On Site | Dec 28 |
+| **[Markel](https://www.markel.com)** | **[Program Service Associate - State National](https://jobright.ai/jobs/info/6afe1f48f3e7976cc610c19c?utm_campaign=1056&utm_source=git)** | Bedford, TX, United States | On Site | Dec 28 |
+| ↳ | **[Program Services Associate - State National](https://jobright.ai/jobs/info/6afe1f4cf3e7976cc610c19f?utm_campaign=1056&utm_source=git)** | Bedford, TX, United States | On Site | Dec 28 |
 | **[Gift of Life Donor Program](https://www.donors1.org/)** | **[Public Affairs Intern](https://jobright.ai/jobs/info/6b328a17241a73c892d49d26?utm_campaign=1056&utm_source=git)** | Philadelphia, PA, United States | On Site | Dec 28 |
 | **[Maryland Energy Administration](https://energy.maryland.gov)** | **[Legislative Intern](https://jobright.ai/jobs/info/6b330aa1253dbcd7bb02cbd6?utm_campaign=1056&utm_source=git)** | Baltimore, MD, United States | On Site | Dec 28 |
 | **[Sutter Health](http://www.sutterhealth.org)** | **[Administrative Healthcare Summer Intern (Graduate Level)](https://jobright.ai/jobs/info/6afa73871465de0d45f86580?utm_campaign=1056&utm_source=git)** | Sacramento, CA, United States | On Site | Dec 28 |
@@ -141,9 +147,9 @@ For a complete list, click the following sortable link below:
 | ↳ | **[Summer Intern, Immigration: Federal Policy](https://jobright.ai/jobs/info/6b1a1b7eacbb325ef720790c?utm_campaign=1056&utm_source=git)** | Washington, D.C., United States | On Site | Dec 23 |
 | ↳ | **[Summer Intern, Immigration: Hemispheric Migration](https://jobright.ai/jobs/info/6b1a0ffae7b99e06befc3b76?utm_campaign=1056&utm_source=git)** | Washington, D.C., United States | On Site | Dec 23 |
 | ↳ | **[Summer Intern, Sycamore & Oak: Community Engagement](https://jobright.ai/jobs/info/6b1a19dbb93830dd54935341?utm_campaign=1056&utm_source=git)** | Washington, D.C., United States | On Site | Dec 23 |
-| ↳ | **[Summer Intern, Policy & Government Affairs: Climate and Energy](https://jobright.ai/jobs/info/6b1a0970488581ad6430d5bc?utm_campaign=1056&utm_source=git)** | Washington, D.C., United States | On Site | Dec 23 |
-| ↳ | **[Summer Intern, Philanthropy: Global Health & Opportunity](https://jobright.ai/jobs/info/6b1ac7b5b24cbc6d68329f2a?utm_campaign=1056&utm_source=git)** | Palo Alto, CA, United States | On Site | Dec 23 |
 | ↳ | **[Summer Intern, E Pluribus Unum: Accelerator Cities](https://jobright.ai/jobs/info/6b1ac7e7b24cbc6d68329f36?utm_campaign=1056&utm_source=git)** | New Orleans, LA, United States | On Site | Dec 23 |
+| ↳ | **[Summer Intern, Philanthropy: Global Health & Opportunity](https://jobright.ai/jobs/info/6b1ac7b5b24cbc6d68329f2a?utm_campaign=1056&utm_source=git)** | Palo Alto, CA, United States | On Site | Dec 23 |
+| ↳ | **[Summer Intern, Policy & Government Affairs: Climate and Energy](https://jobright.ai/jobs/info/6b1a0970488581ad6430d5bc?utm_campaign=1056&utm_source=git)** | Washington, D.C., United States | On Site | Dec 23 |
 | ↳ | **[Summer Intern, Political](https://jobright.ai/jobs/info/6b1a0ecb6b164086759143bc?utm_campaign=1056&utm_source=git)** | Washington, D.C., United States | On Site | Dec 23 |
 | ↳ | **[Summer Intern, Philanthropy: Social Innovation](https://jobright.ai/jobs/info/6b1a0e8ca6d9897b41ee9a21?utm_campaign=1056&utm_source=git)** | Palo Alto, CA, United States | On Site | Dec 23 |
 | ↳ | **[Summer Intern, Policy & Government Affairs: State and Federal Policy](https://jobright.ai/jobs/info/6b1a14d7b5b265c4efdba167?utm_campaign=1056&utm_source=git)** | Washington, D.C., United States | On Site | Dec 23 |
@@ -151,10 +157,4 @@ For a complete list, click the following sortable link below:
 | **[State of Indiana](https://www.in.gov)** | **[Governor's Summer Intern - DOR - Business Systems Support](https://jobright.ai/jobs/info/6b2cda9ac470f06583e47405?utm_campaign=1056&utm_source=git)** | Indianapolis, IN, United States | On Site | Dec 23 |
 | **[North Carolina Department of Agriculture and Consumer Services](http://ncagr.gov)** | **[Justice of the Peace Internship (Unpaid)](https://jobright.ai/jobs/info/6b2bf768c59bb841665fa4e4?utm_campaign=1056&utm_source=git)** | Kyle, TX, United States | On Site | Dec 23 |
 | **[City of Sioux Falls](https://siouxfalls.com)** | **[Ascend Intern - City Planning](https://jobright.ai/jobs/info/6b09cb1baaf0c31c7c9700a0?utm_campaign=1056&utm_source=git)** | Sioux Falls, SD, United States | On Site | Dec 23 |
-| **[Field Museum](https://www.fieldmuseum.org)** | **[Government Affairs & Sponsored Programs Intern](https://jobright.ai/jobs/info/6b2c4811c59bb841665fcd4f?utm_campaign=1056&utm_source=git)** | Chicago, IL, United States | On Site | Dec 23 |
-| **[EdTrust-West](http://edtrustwest.org/)** | **[P-12 Data & Policy Intern](https://jobright.ai/jobs/info/6b2c46da7906d2159fe4a13c?utm_campaign=1056&utm_source=git)** | Washington, DC, United States | On Site | Dec 23 |
-| **[Self-Help Credit Union](https://www.self-help.org/)** | **[Community Engagement Strategy & Research Intern ](https://jobright.ai/jobs/info/6b2ad9602c400b47be4a39c6?utm_campaign=1056&utm_source=git)** | Pasco, WA, United States | On Site | Dec 23 |
-| ↳ | **[Community Engagement Strategy and Research Intern](https://jobright.ai/jobs/info/6b2c31dfc59bb841665fc536?utm_campaign=1056&utm_source=git)** | Wilmington, NC, United States | On Site | Dec 23 |
-| ↳ | **[Community Engagement Strategy and Research Intern](https://jobright.ai/jobs/info/6b29a8d08c05d77f4127343b?utm_campaign=1056&utm_source=git)** | Summerville, SC, United States | On Site | Dec 23 |
-| ↳ | **[Community Engagement Strategy and Research Intern](https://jobright.ai/jobs/info/6b29a8e714df4cb6e63d2f27?utm_campaign=1056&utm_source=git)** | Raleigh, NC, United States | On Site | Dec 23 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
